@@ -94,13 +94,13 @@ This project analyzes **Aerofit treadmill customer data** to identify target aud
 
 1. **Age Factor**: Most customers are young adults (18-35), but **age alone doesn't predict product choice**
    
-2. **Income is King**: Strongest predictor - KP781 buyers have significantly higher income (**$75K+ average vs $45K for KP281**)
+2. **Income is King**: Strongest predictor - KP781 buyers have significantly higher income (**$75,442 average vs. $46,418 for KP281 and $48,974 for KP481**)
 
-3. **Fitness Correlation**: KP781 attracts serious fitness enthusiasts (**82.5% have fitness rating 4-5**)
+3. **Fitness Correlation**: KP781 attracts serious fitness enthusiasts (**90.0% of KP781 buyers rate fitness 4–5**, and **93.5% of Fitness=5 buyers (29/31) chose KP781**, vs. only 3.2% of buyers rated below 4)
 
 4. **Gender Skew**: Premium product shows strong male preference (**82.5% male** for KP781 vs ~50% for others)
 
-5. **Usage Patterns**: Strong correlation between **Fitness → Usage → Miles** (r > 0.7)
+5. **Usage Patterns**: Strong correlation across **Fitness → Usage → Miles** (Fitness–Miles $r = 0.79$, Usage–Miles $r = 0.76$, Fitness–Usage $r = 0.67$)
 
 6. **Marital Status**: Partnered customers dominate all segments (~59%), not a differentiating factor
 
@@ -112,10 +112,10 @@ This project analyzes **Aerofit treadmill customer data** to identify target aud
 
 | Method | Purpose | Key Result |
 |--------|---------|------------|
-| Descriptive Statistics | Central tendency, spread | Mean income: $54K, Range: $30K-$105K |
+| Descriptive Statistics | Central tendency, spread | Mean income: $53,720, Range: $29,562–$104,581 |
 | Contingency Tables | Categorical relationships | Gender-Product significance (p < 0.05) |
-| Correlation Analysis | Variable relationships | Fitness-Usage-Miles cluster (r > 0.7) |
-| Conditional Probability | P(Product \| Feature) | P(KP781 \| High Income) = 68% |
+| Correlation Analysis | Variable relationships | Fitness–Miles $r = 0.79$, Usage–Miles $r = 0.76$, Fitness–Usage $r = 0.67$ |
+| Conditional Probability | P(Product \| Feature) | P(KP781 \| Fitness=5) = 93.5%; P(KP781 \| Income ≥ $60K) = 69.0% (100% at ≥ $70K) |
 
 ### 📈 Visualizations Included
 
@@ -175,8 +175,8 @@ This project analyzes **Aerofit treadmill customer data** to identify target aud
 | Priority | Action | Rationale | Expected Impact |
 |----------|--------|-----------|-----------------|
 | 🔴 HIGH | Ask about weekly exercise frequency first | Usage intensity predicts product choice | +15% conversion rate |
-| 🔴 HIGH | Qualify income before showing KP781 | 68% of high-income buyers prefer premium | +25% premium sales |
-| 🟡 MEDIUM | Use fitness level as secondary qualifier | Rating 4+ customers are 3x more likely to buy KP781 | Better product fit |
+| 🔴 HIGH | Qualify income before showing KP781 | 69.0% of buyers earning $60K+ (and 100% earning $70K+) choose KP781 | +25% premium sales |
+| 🟡 MEDIUM | Use fitness level as secondary qualifier | 65.5% of Fitness 4–5 buyers (and 93.5% of Fitness=5) choose KP781 vs. 3.2% below Fitness 4 | Better product fit |
 
 #### For Marketing Team
 | Channel | Target Audience | Message | Budget Allocation |
@@ -201,17 +201,17 @@ This project analyzes **Aerofit treadmill customer data** to identify target aud
 | Conversion Rate | Baseline | **+15-25%** with data-driven recommendations | Immediate |
 | Marketing ROI | Unknown | **+40%** through targeted campaigns | 3 months |
 | Customer Satisfaction | Good | **Higher** (better product-customer fit) | Ongoing |
-| Average Order Value | ~$1,700 | **+30%** with premium targeting | 6 months |
+| Average Order Value | $1,806 | **+30%** with premium targeting | 6 months |
 
 ### 💰 Revenue Analysis
 
 ```
-Total Sample Revenue:    $299,000 (180 customers)
-├── KP281: $120,000 (40%)
-├── KP481: $105,000 (35%)
-└── KP781: $100,000 (33%) ← Highest per-unit value!
+Total Sample Revenue:    $325,000 (180 customers)
+├── KP281: $120,000 (36.9% share | 80 units @ $1,500)
+├── KP481: $105,000 (32.3% share | 60 units @ $1,750)
+└── KP781: $100,000 (30.8% share | 40 units @ $2,500) ← Highest per-unit value!
 
-Opportunity: Shift 10% of KP281/KP481 buyers to KP781 = +$25K revenue
+Opportunity: Upgrading 10% of KP281 (8 × +$1,000) and KP481 (6 × +$750) buyers to KP781 = +$12,500 revenue
 ```
 
 ---
